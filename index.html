@@ -18,5 +18,14 @@
             navigator.serviceWorker.register('/service-worker.js');
         }*/
     </script>
+  <script>
+    fetch('/pwa/manifest.json')
+      .then(response => response.json())
+      .then(manifest => {
+        const color = manifest.background_color || '#ffffff';
+	console.log(color);
+        document.body.style.backgroundColor = color;
+      });
+  </script>
 </body>
 </html>
