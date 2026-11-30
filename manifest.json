@@ -3,7 +3,7 @@
     "short_name": "MyPWA",
     "start_url": "/pwa",
     "display": "standalone",
-    "background_color": "pink",
+    "background_color": "lime",
     "theme_color": "#2196f3",
     "icons": [
         {
